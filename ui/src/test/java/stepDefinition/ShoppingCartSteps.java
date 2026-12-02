@@ -1,6 +1,7 @@
 package stepDefinition;
 
 import Drivers.PlaywrightPageProvider;
+import com.microsoft.playwright.Page;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -32,11 +33,11 @@ public class ShoppingCartSteps {
 
     @And("the user should see the {string} in the shopping cart")
     public void theUserShouldSeeTheBackpackInTheShoppingCart(String itemName) {
-        pageProvider.getPage().getByTestId(homePage.ShoppingCartLink).click();
+        Page page = pageProvider.getPage();
+        page.getByTestId(homePage.ShoppingCartLink).click();
         assertThat(
-                pageProvider.getPage()
+                page.getByTestId(shoppingCartPage.CartList)
                         .getByTestId(shoppingCartPage.ItemName)
         ).hasText(itemName);
-        System.out.println("Shopping cart should see " + shoppingCartPage.ItemName);
     }
 }

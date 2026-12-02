@@ -2,6 +2,7 @@ package Drivers;
 
 import com.microsoft.playwright.*;
 import io.cucumber.spring.ScenarioScope;
+import jakarta.annotation.PreDestroy;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
@@ -12,6 +13,8 @@ public class PlaywrightPageProvider {
     @Value("${ui.headless}")
     private boolean isHeadless;
 
+    private Playwright playwright;
+    private Browser browser;
     private Page page;
 
     public Page getPage() {
@@ -22,10 +25,10 @@ public class PlaywrightPageProvider {
     }
 
     private void initBrowser() {
-        Playwright playwright = Playwright.create();
+        playwright = Playwright.create();
         playwright.selectors().setTestIdAttribute("data-test");
 
-        Browser browser = launchBrowser(playwright);
+        browser = launchBrowser(playwright);
 
         page = browser.newPage();
     }
@@ -34,5 +37,15 @@ public class PlaywrightPageProvider {
         return playwright.chromium().launch(new BrowserType.LaunchOptions()
                 .setHeadless(isHeadless)
                 .setTimeout(30000));
+    }
+
+    @PreDestroy
+    public void close() {
+        if (browser != null && browser.isConnected()) {
+            browser.close();
+        }
+        if (playwright != null) {
+            playwright.close();
+        }
     }
 }

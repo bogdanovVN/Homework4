@@ -1,0 +1,367 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] homework1                                                          [pom]
+[INFO] core                                                               [jar]
+[INFO] ui                                                                 [jar]
+[INFO] 
+[INFO] -----------------------< org.example:homework1 >------------------------
+[INFO] Building homework1 1.0-SNAPSHOT                                    [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Loaded 24639 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-5: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-5 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-6 is not met by current version 3.10.1
+[INFO] Latest version of plugin org.apache.maven.plugins:maven-compiler-plugin failed compatibility check
+[INFO] Looking for compatible RELEASE version of plugin org.apache.maven.plugins:maven-compiler-plugin
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-4: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-3: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-3 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-2: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-2 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-2 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-1: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-1 has unmet prerequisites: 
+	Required Maven version 4.0.0-beta-3 is not met by current version 3.10.1
+[INFO] Selected plugin org.apache.maven.plugins:maven-compiler-plugin:3.16.0
+[INFO] 
+[INFO] --------------------------< org.example:core >--------------------------
+[INFO] Building core 1.0-SNAPSHOT                                         [2/3]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ core ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ core ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ core ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\core\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ core ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ core ---
+[INFO] 
+[INFO] ---------------------------< org.example:ui >---------------------------
+[INFO] Building ui 1.0-SNAPSHOT                                           [3/3]
+[INFO]   from ui\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.8.1:properties (default) @ ui ---
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ ui ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ ui ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ ui ---
+[INFO] Copying 5 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ ui ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 7 source files with javac [debug target 25] to target\test-classes
+mvn : WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+At line:1 char:1
++ mvn -pl ui -am test 2>&1 | Out-File -Encoding utf8 fork4.log; Get-Con ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ ui ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Nov 26, 2026 3:24:36 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+Nov 26, 2026 3:24:36 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+Nov 26, 2026 3:24:36 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.2)
+
+2026-11-26T15:24:37.757+02:00  INFO 45964 --- [           main] o.example.CucumberSpringConfiguration    : Starting CucumberSpringConfiguration using Java 25.0.5.0.3 with PID 45964 (started by hristian.bogdanov in C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui)
+2026-11-26T15:24:37.764+02:00  INFO 45964 --- [           main] o.example.CucumberSpringConfiguration    : No active profile set, falling back to 1 default profile: "default"
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap 
+classpath has been appended
+2026-11-26T15:24:38.337+02:00  INFO 45964 --- [           main] o.example.CucumberSpringConfiguration    : Started CucumberSpringConfiguration in 0.921 seconds (process running for 2.608)
+
+@ui
+[1mScenario:[22m User logs into Sauce labs                          [90m# classpath:features/Login.feature:7[39m
+Step 0: Website is opened
+  [32m?[39m [32m[1mGiven [22mthe user navigate to the Login page[39m                [90m# stepDefinition.LoginSteps.theUserNavigateToTheLoginPage()[39m
+  [31m?[39m [31m[1mWhen [22mthe user fills in the username[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+        [31mcom.microsoft.playwright.TimeoutError: Error {[39m
+        [31m  message='Timeout 30000ms exceeded.[39m
+        [31m  name='TimeoutError[39m
+        [31m  stack='TimeoutError: Timeout 30000ms exceeded.[39m
+        [31m    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)[39m
+        [31m    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - waiting for locator("username")[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)[39m
+        [31m	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)[39m
+        [31m	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:315)[39m
+        [31m	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:280)[39m
+        [31m	at com.microsoft.playwright.Locator.fill(Locator.java:3513)[39m
+        [31m	at stepDefinition.LoginSteps.theUserEnterValidUsername(LoginSteps.java:39)[39m
+        [31m	at ?.the user fills in the username(classpath:features/Login.feature:8)[39m
+        [31mCaused by: com.microsoft.playwright.TimeoutError: Error {[39m
+        [31m  message='Timeout 30000ms exceeded.[39m
+        [31m  name='TimeoutError[39m
+        [31m  stack='TimeoutError: Timeout 30000ms exceeded.[39m
+        [31m    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)[39m
+        [31m    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - waiting for locator("username")[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)[39m
+        [31m	... 6 more[39m
+  [33m?[39m [33m[1mAnd [22mthe user  fills in the password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [33m?[39m [33m[1mAnd [22mthe user clicks on the login button[39m                  [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [33m?[39m [33m[1mThen [22mthe user should see page header value is [1m'Products'[22m[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+2026-11-26T15:26:06.434+02:00  WARN 45964 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 89.48 s <<< FAILURE! -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[ERROR] UI Scenario.User logs into Sauce labs -- Time elapsed: 89.25 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:315)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:280)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3513)
+	at stepDefinition.LoginSteps.theUserEnterValidUsername(LoginSteps.java:39)
+	at ?.the user fills in the username(classpath:features/Login.feature:8)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 6 more
+
+[INFO] Running org.example.RunCucumberTest
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+
+@ui
+[1mScenario:[22m User logs into Sauce labs                          [90m# classpath:features/Login.feature:7[39m
+Step 0: Website is opened
+  [32m?[39m [32m[1mGiven [22mthe user navigate to the Login page[39m                [90m# stepDefinition.LoginSteps.theUserNavigateToTheLoginPage()[39m
+  [31m?[39m [31m[1mWhen [22mthe user fills in the username[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+        [31mcom.microsoft.playwright.TimeoutError: Error {[39m
+        [31m  message='Timeout 30000ms exceeded.[39m
+        [31m  name='TimeoutError[39m
+        [31m  stack='TimeoutError: Timeout 30000ms exceeded.[39m
+        [31m    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)[39m
+        [31m    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - waiting for locator("username")[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)[39m
+        [31m	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)[39m
+        [31m	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:315)[39m
+        [31m	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:280)[39m
+        [31m	at com.microsoft.playwright.Locator.fill(Locator.java:3513)[39m
+        [31m	at stepDefinition.LoginSteps.theUserEnterValidUsername(LoginSteps.java:39)[39m
+        [31m	at ?.the user fills in the username(classpath:features/Login.feature:8)[39m
+        [31mCaused by: com.microsoft.playwright.TimeoutError: Error {[39m
+        [31m  message='Timeout 30000ms exceeded.[39m
+        [31m  name='TimeoutError[39m
+        [31m  stack='TimeoutError: Timeout 30000ms exceeded.[39m
+        [31m    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)[39m
+        [31m    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - waiting for locator("username")[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)[39m
+        [31m	... 6 more[39m
+  [33m?[39m [33m[1mAnd [22mthe user  fills in the password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [33m?[39m [33m[1mAnd [22mthe user clicks on the login button[39m                  [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [33m?[39m [33m[1mThen [22mthe user should see page header value is [1m'Products'[22m[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+2026-11-26T15:26:38.848+02:00  WARN 45964 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 32.35 s <<< FAILURE! -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[ERROR] UI Scenario.User logs into Sauce labs -- Time elapsed: 32.31 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:315)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:280)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3513)
+	at stepDefinition.LoginSteps.theUserEnterValidUsername(LoginSteps.java:39)
+	at ?.the user fills in the username(classpath:features/Login.feature:8)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:306)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 6 more
+
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.41 s -- in org.example.RunCucumberTest
+2026-11-26T15:26:38.853+02:00  WARN 45964 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR] UI Scenario.User logs into Sauce labs
+[ERROR]   Run 1: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+[ERROR]   Run 2: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at _ProgressController.run (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:13324:32)
+    at DispatcherConnection.dispatch (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-2541506453054101449\package\lib\coreBundle.js:20521:44)
+}
+Call log:
+-   - waiting for locator("username")
+
+[INFO] 
+[INFO] 
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[WARNING] Corrupted channel by directly writing to native stream in forked JVM 1. See FAQ web page and the dump file C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\target\surefire-reports\2026-11-26T15-24-35_287-jvmRun1.dumpstream
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for homework1 1.0-SNAPSHOT:
+[INFO] 
+[INFO] homework1 .......................................... SUCCESS [  0.237 s]
+[INFO] core ............................................... SUCCESS [  1.172 s]
+[ERROR] ui ................................................. FAILURE [02:09 min]
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:10 min
+[INFO] Finished at: 2026-11-26T15:26:39+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project ui: 
+[ERROR] 
+[ERROR] See C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :ui

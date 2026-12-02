@@ -1,0 +1,196 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] homework1                                                          [pom]
+[INFO] core                                                               [jar]
+[INFO] ui                                                                 [jar]
+[INFO] 
+[INFO] -----------------------< org.example:homework1 >------------------------
+[INFO] Building homework1 1.0-SNAPSHOT                                    [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Loaded 24639 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-5: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-5 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-6 is not met by current version 3.10.1
+[INFO] Latest version of plugin org.apache.maven.plugins:maven-compiler-plugin failed compatibility check
+[INFO] Looking for compatible RELEASE version of plugin org.apache.maven.plugins:maven-compiler-plugin
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-4: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-3: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-3 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-2: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-2 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-2 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-1: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-1 has unmet prerequisites: 
+	Required Maven version 4.0.0-beta-3 is not met by current version 3.10.1
+[INFO] Selected plugin org.apache.maven.plugins:maven-compiler-plugin:3.16.0
+[INFO] 
+[INFO] --------------------------< org.example:core >--------------------------
+[INFO] Building core 1.0-SNAPSHOT                                         [2/3]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ core ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ core ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug target 25] to target\classes
+mvn : WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+At line:1 char:1
++ mvn -pl ui -am test 2>&1 | Out-File -Encoding utf8 fork5.log; Get-Con ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ core ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\core\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ core ---
+[INFO] 
+[INFO] ---------------------------< org.example:ui >---------------------------
+[INFO] Building ui 1.0-SNAPSHOT                                           [3/3]
+[INFO]   from ui\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.8.1:properties (default) @ ui ---
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ ui ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ ui ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ ui ---
+[INFO] Copying 5 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ ui ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug target 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ ui ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Nov 26, 2026 3:27:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+Nov 26, 2026 3:27:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+Nov 26, 2026 3:27:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.2)
+
+2026-11-26T15:28:00.124+02:00  INFO 25088 --- [           main] o.example.CucumberSpringConfiguration    : Starting CucumberSpringConfiguration using Java 25.0.5.0.3 with PID 25088 (started by hristian.bogdanov in C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui)
+2026-11-26T15:28:00.128+02:00  INFO 25088 --- [           main] o.example.CucumberSpringConfiguration    : No active profile set, falling back to 1 default profile: "default"
+2026-11-26T15:28:01.349+02:00  INFO 25088 --- [           main] o.example.CucumberSpringConfiguration    : Started CucumberSpringConfiguration in 1.73 seconds (process running for 4.165)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap 
+classpath has been appended
+
+@ui
+[1mScenario:[22m User logs into Sauce labs                          [90m# classpath:features/Login.feature:7[39m
+Step 0: Website is opened
+  [32m?[39m [32m[1mGiven [22mthe user navigate to the Login page[39m                [90m# stepDefinition.LoginSteps.theUserNavigateToTheLoginPage()[39m
+  [32m?[39m [32m[1mWhen [22mthe user fills in the username[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+  [32m?[39m [32m[1mAnd [22mthe user  fills in the password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [32m?[39m [32m[1mAnd [22mthe user clicks on the login button[39m                  [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [32m?[39m [32m[1mThen [22mthe user should see page header value is [1m'Products'[22m[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+2026-11-26T15:28:08.220+02:00  WARN 25088 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.111 s -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[INFO] Running org.example.RunCucumberTest
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+
+@ui
+[1mScenario:[22m User logs into Sauce labs                          [90m# classpath:features/Login.feature:7[39m
+Step 0: Website is opened
+  [32m?[39m [32m[1mGiven [22mthe user navigate to the Login page[39m                [90m# stepDefinition.LoginSteps.theUserNavigateToTheLoginPage()[39m
+  [32m?[39m [32m[1mWhen [22mthe user fills in the username[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+  [32m?[39m [32m[1mAnd [22mthe user  fills in the password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [32m?[39m [32m[1mAnd [22mthe user clicks on the login button[39m                  [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [32m?[39m [32m[1mThen [22mthe user should see page header value is [1m'Products'[22m[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+2026-11-26T15:28:10.543+02:00  WARN 25088 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.213 s -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.314 s -- in org.example.RunCucumberTest
+2026-11-26T15:28:10.552+02:00  WARN 25088 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for homework1 1.0-SNAPSHOT:
+[INFO] 
+[INFO] homework1 .......................................... SUCCESS [  0.229 s]
+[INFO] core ............................................... SUCCESS [  2.542 s]
+[INFO] ui ................................................. SUCCESS [ 23.227 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  26.090 s
+[INFO] Finished at: 2026-11-26T15:28:11+02:00
+[INFO] ------------------------------------------------------------------------

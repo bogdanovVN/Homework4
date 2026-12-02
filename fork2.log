@@ -1,0 +1,313 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] homework1                                                          [pom]
+[INFO] core                                                               [jar]
+[INFO] ui                                                                 [jar]
+[INFO] 
+[INFO] -----------------------< org.example:homework1 >------------------------
+[INFO] Building homework1 1.0-SNAPSHOT                                    [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Loaded 24639 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-5: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-5 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-6 is not met by current version 3.10.1
+[INFO] Latest version of plugin org.apache.maven.plugins:maven-compiler-plugin failed compatibility check
+[INFO] Looking for compatible RELEASE version of plugin org.apache.maven.plugins:maven-compiler-plugin
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-4: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-3: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-3 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-2: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-2 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-2 is not met by current version 3.10.1
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-1: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-1 has unmet prerequisites: 
+	Required Maven version 4.0.0-beta-3 is not met by current version 3.10.1
+[INFO] Selected plugin org.apache.maven.plugins:maven-compiler-plugin:3.16.0
+[INFO] 
+[INFO] --------------------------< org.example:core >--------------------------
+[INFO] Building core 1.0-SNAPSHOT                                         [2/3]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ core ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ core ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ core ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\core\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ core ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ core ---
+[INFO] 
+[INFO] ---------------------------< org.example:ui >---------------------------
+[INFO] Building ui 1.0-SNAPSHOT                                           [3/3]
+[INFO]   from ui\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.8.1:properties (default) @ ui ---
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ ui ---
+[INFO] skip non existing resourceDirectory C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ ui ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ ui ---
+[INFO] Copying 5 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ ui ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ ui ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+mvn : Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+At line:1 char:1
++ mvn -pl ui -am test 2>&1 | Out-File -Encoding utf8 fork2.log; Get-Con ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Nov 26, 2026 3:...ifier logIssues:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.020 s <<< FAILURE! -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[ERROR] io.cucumber.junit.platform.engine.CucumberTestEngine -- Time elapsed: 0.020 s <<< ERROR!
+io.cucumber.core.exception.CucumberException: 
+io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+	at io.cucumber.core.plugin.PluginFactory.newInstance(PluginFactory.java:123)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:101)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:64)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.getCucumberExecutionContext(CucumberEngineExecutionContext.java:61)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.startTestRun(CucumberEngineExecutionContext.java:104)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.ifChildren(CucumberEngineDescriptor.java:67)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.prepare(CucumberEngineDescriptor.java:37)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.prepare(CucumberEngineDescriptor.java:14)
+Caused by: io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+	at io.cucumber.core.plugin.JsonInstance.createMissingDependenciesException(JsonInstance.java:60)
+	at io.cucumber.core.plugin.JsonInstance.lambda$instance$0(JsonInstance.java:37)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at io.cucumber.core.plugin.JsonInstance.instance(JsonInstance.java:37)
+	at io.cucumber.core.plugin.JsonInstance.serializer(JsonInstance.java:46)
+	at io.cucumber.core.plugin.HtmlFormatter.<init>(HtmlFormatter.java:18)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at io.cucumber.core.plugin.PluginFactory.newInstance(PluginFactory.java:119)
+	... 9 more
+
+[INFO] Running org.example.RunCucumberTest
+[INFO] Running io.cucumber.junit.platform.engine.CucumberTestEngine
+Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[ERROR] io.cucumber.junit.platform.engine.CucumberTestEngine -- Time elapsed: 0.005 s <<< ERROR!
+io.cucumber.core.exception.CucumberException: 
+io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+	at io.cucumber.core.plugin.PluginFactory.newInstance(PluginFactory.java:123)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:101)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:64)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.getCucumberExecutionContext(CucumberEngineExecutionContext.java:61)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.startTestRun(CucumberEngineExecutionContext.java:104)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.ifChildren(CucumberEngineDescriptor.java:67)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.prepare(CucumberEngineDescriptor.java:37)
+	at io.cucumber.junit.platform.engine.CucumberEngineDescriptor.prepare(CucumberEngineDescriptor.java:14)
+Caused by: io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+	at io.cucumber.core.plugin.JsonInstance.createMissingDependenciesException(JsonInstance.java:60)
+	at io.cucumber.core.plugin.JsonInstance.lambda$instance$0(JsonInstance.java:37)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at io.cucumber.core.plugin.JsonInstance.instance(JsonInstance.java:37)
+	at io.cucumber.core.plugin.JsonInstance.serializer(JsonInstance.java:46)
+	at io.cucumber.core.plugin.HtmlFormatter.<init>(HtmlFormatter.java:18)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at io.cucumber.core.plugin.PluginFactory.newInstance(PluginFactory.java:119)
+	... 9 more
+
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in org.example.RunCucumberTest
+Nov 26, 2026 3:22:00 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR] io.cucumber.junit.platform.engine.CucumberTestEngine.null
+[ERROR]   Run 1: CucumberTestEngine ╗ Cucumber io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+[ERROR]   Run 2: CucumberTestEngine ╗ Cucumber io.cucumber.core.exception.CucumberException: Cucumber needs a JSON library to write reports.
+
+Please ensure one of following dependencies is available.
+
+Jackson 2, which requires
+- com.fasterxml.jackson.databind.json.JsonMapper from com.fasterxml.jackson.core:jackson-databind
+- com.fasterxml.jackson.datatype.jdk8.Jdk8Module from com.fasterxml.jackson.datatype:jackson-datatype-jdk8
+
+Jackson 3, which requires
+- tools.jackson.databind.json.JsonMapper from tools.jackson.core:jackson-databind
+
+
+If you can't use of any of these libraries, but can use another well known library please create an issue.
+
+[INFO] 
+[INFO] 
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for homework1 1.0-SNAPSHOT:
+[INFO] 
+[INFO] homework1 .......................................... SUCCESS [  0.349 s]
+[INFO] core ............................................... SUCCESS [  2.206 s]
+[ERROR] ui ................................................. FAILURE [  7.190 s]
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.861 s
+[INFO] Finished at: 2026-11-26T15:22:00+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project ui: 
+[ERROR] 
+[ERROR] See C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :ui

@@ -1,0 +1,205 @@
+﻿mvn : WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+At line:1 char:1
++ mvn -q -pl ui -am test 2>&1 | Out-File -Encoding utf8 verify-run.log; ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Nov 27, 2026 2:21:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+Nov 27, 2026 2:21:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+Nov 27, 2026 2:21:58 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+WARNING: TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better 
+support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. 
+Please consult the JUnit 6 documentation on test selection.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.2)
+
+2026-11-27T14:22:00.049+02:00  INFO 16600 --- [           main] o.example.CucumberSpringConfiguration    : Starting CucumberSpringConfiguration using Java 25.0.5.0.3 with PID 16600 (started by hristian.bogdanov in C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui)
+2026-11-27T14:22:00.053+02:00  INFO 16600 --- [           main] o.example.CucumberSpringConfiguration    : No active profile set, falling back to 1 default profile: "default"
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap 
+classpath has been appended
+2026-11-27T14:22:00.709+02:00  INFO 16600 --- [           main] o.example.CucumberSpringConfiguration    : Started CucumberSpringConfiguration in 0.972 seconds (process running for 2.835)
+
+@ui
+[1mScenario:[22m Successful login with valid credentials             [90m# classpath:features/Login.feature:7[39m
+        [31mcom.microsoft.playwright.PlaywrightException: Error {[39m
+        [31m  message='net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/[39m
+        [31m  name='Error[39m
+        [31m  stack='Error: net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/[39m
+        [31m    at _FrameSession._navigate (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:39475:17)[39m
+        [31m    at async _Frame2.gotoImpl (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:25259:28)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - navigating to "https://www.saucedemo.com/", waiting until "load"[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:58)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)[39m
+        [31m	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)[39m
+        [31m	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)[39m
+        [31m	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)[39m
+        [31m	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)[39m
+        [31m	at com.microsoft.playwright.Page.navigate(Page.java:5805)[39m
+        [31m	at hooks.UiHooks.preparePlaywrightInstance(UiHooks.java:22)[39m
+        [31mCaused by: com.microsoft.playwright.impl.DriverException: Error {[39m
+        [31m  message='net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/[39m
+        [31m  name='Error[39m
+        [31m  stack='Error: net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/[39m
+        [31m    at _FrameSession._navigate (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:39475:17)[39m
+        [31m    at async _Frame2.gotoImpl (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:25259:28)[39m
+        [31m}[39m
+        [31mCall log:[39m
+        [31m-   - navigating to "https://www.saucedemo.com/", waiting until "load"[39m
+        [31m[39m
+        [31m	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:310)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)[39m
+        [31m	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)[39m
+        [31m	... 6 more[39m
+  [33m?[39m [33m[1mGiven [22mthe user is on the Login page[39m                       [90m# stepDefinition.LoginSteps.theUserIsOnTheLoginPage()[39m
+  [33m?[39m [33m[1mWhen [22mthe user enters a valid username[39m                     [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+  [33m?[39m [33m[1mAnd [22mthe user enters a valid password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [33m?[39m [33m[1mAnd [22mthe user clicks the Login button[39m                      [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [33m?[39m [33m[1mThen [22mthe user should be redirected to the [1m'Products'[22m page[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+
+@ui
+[1mScenario:[22m Add a product to the shopping cart                  [90m# classpath:features/ShoppingCart.feature:7[39m
+  [32m?[39m [32m[1mGiven [22mthe user is on the Login page[39m                       [90m# stepDefinition.LoginSteps.theUserIsOnTheLoginPage()[39m
+  [32m?[39m [32m[1mGiven [22mthe user is logged in[39m                               [90m# stepDefinition.LoginSteps.theUserIsLoggedIn()[39m
+  [32m?[39m [32m[1mWhen [22mthe user adds the Backpack to the shopping cart[39m      [90m# stepDefinition.ShoppingCartSteps.theUserAddsTheBackpackToTheShoppingCart()[39m
+Shopping cart should contain 1
+  [32m?[39m [32m[1mThen [22mthe shopping cart should contain [1m1[22m item[39m              [90m# stepDefinition.ShoppingCartSteps.theShoppingCartShouldContainItem(java.lang.Integer)[39m
+  [32m?[39m [32m[1mAnd [22mthe user should see the Backpack in the shopping cart[39m [90m# stepDefinition.ShoppingCartSteps.theUserShouldSeeTheBackpackInTheShoppingCart()[39m
+2026-11-27T14:22:14.964+02:00  WARN 16600 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 15.74 s <<< FAILURE! -- in io.cucumber.junit.platform.engine.CucumberTestEngine
+[ERROR] Login.Successful login with valid credentials -- Time elapsed: 11.20 s <<< ERROR!
+com.microsoft.playwright.PlaywrightException: 
+Error {
+  message='net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+  name='Error
+  stack='Error: net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+    at _FrameSession._navigate (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://www.saucedemo.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:58)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:5805)
+	at hooks.UiHooks.preparePlaywrightInstance(UiHooks.java:22)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+  name='Error
+  stack='Error: net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+    at _FrameSession._navigate (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://www.saucedemo.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:310)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 6 more
+
+
+@ui
+[1mScenario:[22m Successful login with valid credentials             [90m# classpath:features/Login.feature:7[39m
+  [32m?[39m [32m[1mGiven [22mthe user is on the Login page[39m                       [90m# stepDefinition.LoginSteps.theUserIsOnTheLoginPage()[39m
+  [32m?[39m [32m[1mWhen [22mthe user enters a valid username[39m                     [90m# stepDefinition.LoginSteps.theUserEnterValidUsername()[39m
+  [32m?[39m [32m[1mAnd [22mthe user enters a valid password[39m                      [90m# stepDefinition.LoginSteps.theUserEnterValidPassword()[39m
+  [32m?[39m [32m[1mAnd [22mthe user clicks the Login button[39m                      [90m# stepDefinition.LoginSteps.theUserClickOnTheLoginButton()[39m
+  [32m?[39m [32m[1mThen [22mthe user should be redirected to the [1m'Products'[22m page[39m [90m# stepDefinition.LoginSteps.theUserShouldSeeHeaderValueIs(java.lang.String)[39m
+
+@ui
+[1mScenario:[22m Add a product to the shopping cart                  [90m# classpath:features/ShoppingCart.feature:7[39m
+  [32m?[39m [32m[1mGiven [22mthe user is on the Login page[39m                       [90m# stepDefinition.LoginSteps.theUserIsOnTheLoginPage()[39m
+  [32m?[39m [32m[1mGiven [22mthe user is logged in[39m                               [90m# stepDefinition.LoginSteps.theUserIsLoggedIn()[39m
+  [32m?[39m [32m[1mWhen [22mthe user adds the Backpack to the shopping cart[39m      [90m# stepDefinition.ShoppingCartSteps.theUserAddsTheBackpackToTheShoppingCart()[39m
+Shopping cart should contain 1
+  [32m?[39m [32m[1mThen [22mthe shopping cart should contain [1m1[22m item[39m              [90m# stepDefinition.ShoppingCartSteps.theShoppingCartShouldContainItem(java.lang.Integer)[39m
+  [32m?[39m [32m[1mAnd [22mthe user should see the Backpack in the shopping cart[39m [90m# stepDefinition.ShoppingCartSteps.theUserShouldSeeTheBackpackInTheShoppingCart()[39m
+2026-11-27T14:22:24.581+02:00  WARN 16600 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'cucumber' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection.
+2026-11-27T14:22:24.588+02:00  WARN 16600 --- [           main] o.j.p.l.core.DiscoveryIssueNotifier      : TestEngine with ID 'junit-platform-suite' encountered a non-critical issue during test discovery:
+
+(1) [WARNING] [cucumber] Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 6 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 6 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 6 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 6 documentation on test selection (via @Suite org.example.RunCucumberTest).
+[ERROR] Errors: 
+[ERROR] Login.Successful login with valid credentials
+[ERROR]   Run 1: Error {
+  message='net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+  name='Error
+  stack='Error: net::ERR_NETWORK_CHANGED at https://www.saucedemo.com/
+    at _FrameSession._navigate (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\HRISTI~1.BOG\AppData\Local\Temp\playwright-java-3952602109535111170\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://www.saucedemo.com/", waiting until "load"
+
+[ERROR] Tests run: 3, Failures: 0, Errors: 1, Skipped: 0
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project ui: 
+[ERROR] 
+[ERROR] See C:\Users\hristian.bogdanov\AutomationProject\Homework\Homework\ui\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :ui
